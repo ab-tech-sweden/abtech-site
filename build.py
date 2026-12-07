@@ -107,14 +107,17 @@ def product_jsonld(name: str, description: str, image_file: str) -> dict:
     }
 
 
-def page(depth: int, current: str, title: str, body: str, extra_head: str = "", description: str = "", json_ld=None, early_head: str = "") -> str:
+UMAMI_TAG = '  <script defer src="https://cloud.umami.is/script.js" data-website-id="fa54b4e0-dc8f-4e71-9867-172a0f3c9e22"></script>\n'
+
+
+def page(depth: int, current: str, title: str, body: str, extra_head: str = "", description: str = "", json_ld=None, early_head: str = "", analytics: bool = True) -> str:
     p = prefix(depth)
     desc = description or "High-end audio and tech products from Alexander Bladelius Technologies AB. Designed and made in Sweden."
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-{early_head}  <meta name="viewport" content="width=device-width, initial-scale=1">
+{UMAMI_TAG if analytics else ""}{early_head}  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{htmlmod.escape(title)}</title>
   <meta name="description" content="{htmlmod.escape(desc)}">
   <link rel="icon" href="{p}favicon.png" type="image/png">
@@ -545,7 +548,7 @@ def privacy_policy():
       <p>TON stores the following on the device, using iOS system storage (UserDefaults, security-scoped bookmarks, and an on-device cover cache). This data does not leave the device unless you use a feature that needs it (for example, sending a file you chose to a player on your local network).</p>
       <ul>
         <li>The player you last selected, and addresses you have added manually.</li>
-        <li>Playback preferences such as repeat, whether the volume buttons control the network player, and whether the lock-screen Live Activity is enabled.</li>
+        <li>Playback preferences such as repeat, and whether the volume buttons control the network player.</li>
         <li>Equalizer settings and any equalizer presets you save.</li>
         <li>Security-scoped bookmarks for folders you add from the Files app (including a USB drive or a network share already connected in Files). TON can read the audio files and artwork in those folders in order to play them or show them in the library.</li>
         <li>Cached album artwork, used only to display covers in the app.</li>
@@ -611,7 +614,7 @@ def privacy_policy():
       </div>
     </div>
   </main>"""
-    write("privacy-policy.html", page(0, "", "AB-Tech – Privacy Policy", body,
+    write("privacy-policy.html", page(0, "", "AB-Tech – Privacy Policy", body, analytics=False,
           extra_head='  <meta name="robots" content="noindex">\n',
           description="Privacy Policy for the TON iOS and iPadOS app by Alexander Bladelius Technologies AB."))
 
@@ -626,7 +629,7 @@ def support():
       <p class="meta">Please include the app version (Settings → About) and a short description of what you were doing.</p>
     </div>
   </main>"""
-    write("support.html", page(0, "", "AB-Tech – TON support", body,
+    write("support.html", page(0, "", "AB-Tech – TON support", body, analytics=False,
           extra_head='  <meta name="robots" content="noindex">\n',
           description="Support for the TON iOS and iPadOS music player."))
 
