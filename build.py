@@ -619,6 +619,85 @@ def privacy_policy():
           description="Privacy Policy for the TON iOS and iPadOS app by Alexander Bladelius Technologies AB."))
 
 
+def ab_tech_app_privacy_policy():
+    body = """  <main class="page">
+    <div class="wrap legal">
+      <p class="eyebrow">Alexander Bladelius Technologies AB</p>
+      <h1>AB-Tech privacy policy</h1>
+      <p class="meta">Last updated: 1 January 2027</p>
+      <p class="meta">Product: AB-Tech for iPhone and iPad (bundle identifier se.abtech.streamer)</p>
+      <p class="meta">Controller: Alexander Bladelius Technologies AB, Sweden</p>
+
+      <h2>1. Summary</h2>
+      <p>AB-Tech is a remote control for the AB-Tech Streamer and compatible linked hi-fi devices, such as an AB-Tech preamp. The app finds your devices on your local network and lets you control music playback and device settings.</p>
+      <p>The app does not have user accounts. It contains no advertising, analytics or third-party crash-reporting services. AB-Tech does not sell your personal data and does not track you across other companies' apps or websites.</p>
+
+      <h2>2. Local network</h2>
+      <p>When you allow Local Network access, the app uses Bonjour to discover compatible AB-Tech devices on your network. You can also enter a device's address manually. The app then displays the device's controls, sends your playback and setting commands, and loads music information and artwork.</p>
+      <p>The streamer page shown inside the app is served by your own streamer. Connection state, library information and playback controls stay between your iPhone or iPad and your devices, except where a feature below reaches the internet.</p>
+      <p>Without Local Network access, the app cannot find your devices automatically. You can change this permission in the Settings app on your iPhone or iPad.</p>
+
+      <h2>3. Information stored on your iPhone or iPad</h2>
+      <p>The app stores the following locally, in iOS app storage (UserDefaults):</p>
+      <ul>
+        <li>The last used device and the devices and systems you have selected, including device names, network addresses and model information.</li>
+        <li>Custom names you give to preamp inputs.</li>
+        <li>Interface preferences, such as the selected tab and the app mode.</li>
+        <li>If your preamp protects its settings, a device access token issued by that preamp, which the app uses to authorise settings changes.</li>
+      </ul>
+      <p>The embedded device page stores cookies and website data, including a cookie that remembers the app mode and temporary page preferences. These are used for the app's functions, not for advertising.</p>
+      <p>Settings you change on a streamer or preamp are sent to that device. This can include Wi-Fi network details and Wi-Fi passwords, and credentials for network music shares. Those credentials are stored and used by the device to connect to your network.</p>
+      <p>The app does not send its local settings or diagnostic information to AB-Tech. iOS may record ordinary system logs and may include app data in your device backups, depending on your Apple settings.</p>
+
+      <h2>4. Lock screen</h2>
+      <p>If the lock-screen player is on, the app gives Apple's system Now Playing controls information such as the track title, artist, album, artwork and playback position. This lets you control playback from the lock screen and Control Center.</p>
+
+      <h2>5. Internet services used by the streamer and the app</h2>
+      <p>The streamer itself makes most of the internet requests needed for music and music information. In some cases, the app or the page it displays loads artwork directly from an address supplied by a music service. Any internet server you connect to can see the IP address of the connection and standard request information.</p>
+      <ul>
+        <li><strong>Internet radio:</strong> When you search for radio stations, the search text is sent to radio-browser.info. When you play a station, the streamer connects to that station's server. The streamer also downloads station logos.</li>
+        <li><strong>Album artwork and artist information:</strong> If enabled (it is on by default), the streamer sends artist names, album names or music identifiers to Cover Art Archive, Apple's iTunes Search and Wikidata, and downloads images from Wikimedia Commons. You can turn off this online lookup with <strong>Online album art</strong> in the streamer settings.</li>
+        <li><strong>Music services:</strong> Qobuz Connect, AirPlay and Bluetooth let you play audio from the corresponding app or device. When you use a third-party music service, that service handles your account and listening under its own privacy policy. The AB-Tech app does not sell subscriptions.</li>
+        <li><strong>Firmware updates and add-ons:</strong> The streamer contacts its update server, hosted on GitHub, to check for and download software updates.</li>
+        <li><strong>External links:</strong> Links to other websites, including the AB-Tech website, open outside the app.</li>
+      </ul>
+      <p>In the password-protected developer mode, the app can also open a TIDAL sign-in page. That sign-in page uses a non-persistent web session, and the app passes the sign-in result to your streamer.</p>
+
+      <h2>6. Support</h2>
+      <p>If you choose to contact us through <a href="https://ab-tech.se/contact/">the AB-Tech contact page</a>, the information you enter (your name, email address, optional phone number and message) is submitted through Web3Forms, the service that delivers the website's contact form. We use it only to answer your enquiry and provide support. Opening this website is optional.</p>
+
+      <h2>7. Permissions</h2>
+      <ul>
+        <li><strong>Local Network:</strong> required to discover and control your devices.</li>
+        <li>The app does not request access to your contacts, calendar, camera, microphone, location or photo library. The app itself does not use Bluetooth; Bluetooth audio is handled between your phone and the streamer through the system settings.</li>
+      </ul>
+
+      <h2>8. Legal basis and your rights</h2>
+      <p>Where the GDPR applies, we process information as needed to provide the app and the functions you choose to use, and to answer support requests. Where processing depends on a device permission, you can withdraw that permission in iOS Settings.</p>
+      <p>You have the right to request access to, correction or deletion of your personal data, to request restriction of processing, to object to processing, and to receive your data where portability applies. You may also complain to a supervisory authority, such as the Swedish Authority for Privacy Protection (Integritetsskyddsmyndigheten, IMY).</p>
+
+      <h2>9. Retention and deletion</h2>
+      <p>Local app data remains until it is changed or the app is deleted. Deleting the app removes its local storage. Data stored on the streamer or preamp, such as device settings and library information, remains on that device and is managed through its settings. Support enquiries are kept only for as long as needed to handle them and to meet any applicable legal obligations.</p>
+
+      <h2>10. Children</h2>
+      <p>The app is not directed at children, and AB-Tech does not knowingly collect personal data from children through it.</p>
+
+      <h2>11. Changes</h2>
+      <p>We will update this page if the way the app handles information changes, and we will change the date at the top.</p>
+
+      <h2>12. Contact</h2>
+      <div class="legal-card">
+        <p>Alexander Bladelius Technologies AB</p>
+        <p>Website: <a href="https://ab-tech.se/">https://ab-tech.se/</a></p>
+        <p>Support: <a href="https://ab-tech.se/contact/">https://ab-tech.se/contact/</a></p>
+      </div>
+    </div>
+  </main>"""
+    write("ab-tech-app-privacy.html", page(0, "", "AB-Tech – Privacy Policy for the AB-Tech app", body, analytics=False,
+          extra_head='  <meta name="robots" content="noindex">\n',
+          description="Privacy Policy for the AB-Tech iPhone and iPad app by Alexander Bladelius Technologies AB."))
+
+
 def support():
     body = """  <main class="page">
     <div class="wrap legal">
@@ -924,6 +1003,7 @@ def main():
     about()
     contact()
     privacy_policy()
+    ab_tech_app_privacy_policy()
     support()
     bladelius()
     reviews()
